@@ -1,0 +1,36 @@
+# --- SIRLAR / SECRETS (hech qachon commit qilinmasin) ---
+*.key
+*_key.txt
+nvidia_key.txt
+.env
+secrets/
+
+# --- MA'LUMOTLAR / DATA (audio va matnlar — shaxsiy, og'ir) ---
+data/raw/*
+data/segments/*
+data/done/*
+data/dataset/
+data/*.zip
+data/labels.tsv
+data/drafts.tsv
+!data/raw/.gitkeep
+!data/segments/.gitkeep
+
+# --- MODELLAR (og'ir, alohida yuklab olinadi) ---
+models/
+*.bin
+*.onnx
+*.pt
+*.ct2
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# --- OS / tahrirlovchi ---
+.DS_Store
+.idea/
+.vscode/

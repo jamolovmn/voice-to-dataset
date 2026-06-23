@@ -1,0 +1,5 @@
+# STT dataset tool — talab qilinadigan paketlar
+# O'rnatish:  pip install -r requirements.txt
+faster-whisper>=1.0.0
+numpy>=1.24
+aiohttp>=3.9
